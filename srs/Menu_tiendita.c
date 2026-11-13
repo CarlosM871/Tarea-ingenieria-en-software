@@ -1,25 +1,27 @@
 #include<stdio.h>
 int main()
 {
-    int opcion;
-    float manzanas=52.50;
+    int opcion_menu;
+    double manzanas=55.50;
     float total_manzanas;
     float total_carne;
-    float carne=200.25;
+    double carne=215.25;
     int cantidad_manzanas;
     int cantidad_carne;
     float total;
     while(opcion!=3)
     {
-        printf("======================================== \n");
-        printf("  bienvenido a la tienda inconveniente \n");
-        printf("======================================== \n");
+
+        printf("========================================== \n");
+        printf("             Hola, buenas tardes        \n");
+        printf("    bienvenido a la tienda inconveniente \n");
+        printf("========================================== \n");
         printf("1. comprar articulo/editar compra \n");
         printf("2. pasar a caja \n");
         printf("3. salir \n");
         printf("seleccione una opcion: ");
-        scanf("%d", &opcion);
-        switch (opcion)
+        scanf("%d", &opcion_menu);
+        switch (opcion_menu)
         {
             case 1:
             printf("\n seleccione cuantas manzanas quiere: ");
